@@ -2,15 +2,10 @@
 bin/
 obj/
 
-# Archivos de usuario específicos de Visual Studio / Rider
+# Archivos específicos de Visual Studio 
 .vs/
 *.rsuser
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
-
-# Opcional: ignorar los JSON locales si no quieres subir tareas de prueba a GitHub.
-# Como ya los vaciamos con [], no es necesario ignorarlos, pero puedes descomentar las líneas abajo si quieres:
-# tareas.json
-# agenda.json
