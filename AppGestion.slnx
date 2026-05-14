@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AppGestion.Domain\AppGestion.Domain.csproj" />
+  <Project Path="AppGestion.Application\AppGestion.Application.csproj" />
+  <Project Path="AppGestion.Infrastructure\AppGestion.Infrastructure.csproj" />
+  <Project Path="AppGestion.ConsoleUI\AppGestion.ConsoleUI.csproj" />
+</Solution>
